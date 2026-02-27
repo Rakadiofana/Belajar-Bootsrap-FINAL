@@ -39,9 +39,8 @@ body{
 }
 
 body {
-    font-family: cursive, 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: "Times New Roman", Times, serif;
 }
-
 /* promo */
 
 .hovered-card {
@@ -192,3 +191,4 @@ footer{
 footer .text-muted {
     color: #fff !important;
 }
+
